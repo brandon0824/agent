@@ -1,4 +1,11 @@
-"""Call the Gemini API through the configured gateway."""
+"""
+通过配置的网关调用 Gemini generateContent API 的命令行脚本。
+
+功能说明：
+1. 从 .env 读取 GOOGLE_GEMINI_BASE_URL、GEMINI_API_KEY、GEMINI_MODEL（可选 GEMINI_TIMEOUT_SECONDS）。
+2. 支持通过命令行参数传入问题，或未传参数时在终端交互式输入问题。
+3. 向 {GOOGLE_GEMINI_BASE_URL}/v1beta/models/{GEMINI_MODEL}:generateContent 发送 POST 请求并打印模型回复文本。
+"""
 
 from __future__ import annotations
 
